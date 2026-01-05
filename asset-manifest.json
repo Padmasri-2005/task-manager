@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/task-manager/static/css/main.60eb2b0b.css",
+    "main.js": "/task-manager/static/js/main.e58ecee5.js",
+    "index.html": "/task-manager/index.html",
+    "main.60eb2b0b.css.map": "/task-manager/static/css/main.60eb2b0b.css.map",
+    "main.e58ecee5.js.map": "/task-manager/static/js/main.e58ecee5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.60eb2b0b.css",
+    "static/js/main.e58ecee5.js"
+  ]
+}
